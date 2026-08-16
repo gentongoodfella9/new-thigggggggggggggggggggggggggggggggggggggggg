@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forex AI Coach — Live Market</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand">● FOREX AI</div>
+  <div class="sub">LIVE MARKET • PRACTICE LAB</div>
+  <nav>
+    <button class="nav active" data-section="dashboard">⌂ Dashboard</button>
+    <button class="nav" data-section="live">◈ Live Forex</button>
+    <button class="nav" data-section="coach">✦ AI Coach</button>
+    <button class="nav" data-section="practice">◉ Practice</button>
+    <button class="nav" data-section="learn">◇ Learn</button>
+  </nav>
+  <div class="guardian"><b>AI GUARDIAN</b><p>● Monitoring demo mode</p><small>Live market viewing is connected to an external market-data/chart provider. No real-money orders are sent.</small></div>
+</aside>
+
+<main>
+<header><div><span>LIVE EDUCATIONAL MARKET</span><h1>Forex AI Coach</h1></div><div class="right"><b>DEMO ONLY</b><time id="clock"></time></div></header>
+
+<section id="dashboard" class="section active">
+  <div class="hero"><div><label>● LIVE MARKET WATCH</label><h2>Your AI teacher can watch the market with you.</h2><p>Use the live chart below to study price movement. The practice system remains virtual and does not place broker orders.</p><button class="primary" data-go="live">Open Live Forex →</button></div><div class="orb">AI</div></div>
+  <div class="cards">
+    <div><small>PAIR</small><strong>EUR/USD</strong><em>Live chart</em></div>
+    <div><small>MARKET SOURCE</small><strong>TradingView</strong><em>External feed</em></div>
+    <div><small>AI MODE</small><strong class="green">WATCHING</strong><em>Educational</em></div>
+    <div><small>ACCOUNT</small><strong>$10,000</strong><em>Virtual only</em></div>
+  </div>
+  <div class="panel"><h3>Live market connection</h3><p class="muted">The chart is loaded from TradingView. It follows the selected forex symbol online. Exact quote availability can depend on the exchange/data provider and TradingView's current feed.</p><div class="source"><b>LIVE SOURCE</b><a href="https://www.tradingview.com/markets/currencies/" target="_blank" rel="noopener">Open TradingView Forex Markets ↗</a></div></div>
+</section>
+
+<section id="live" class="section">
+  <div class="title"><div><span>REAL-TIME MARKET VIEW</span><h2>Live Forex</h2></div><a class="source-link" href="https://www.tradingview.com/markets/currencies/" target="_blank">Source ↗</a></div>
+  <div class="symbols">
+    <button class="symbol active" data-symbol="FX:EURUSD">EUR/USD</button>
+    <button class="symbol" data-symbol="FX:GBPUSD">GBP/USD</button>
+    <button class="symbol" data-symbol="FX:USDJPY">USD/JPY</button>
+    <button class="symbol" data-symbol="FX:AUDUSD">AUD/USD</button>
+    <button class="symbol" data-symbol="FX:USDCAD">USD/CAD</button>
+    <button class="symbol" data-symbol="FX:USDCHF">USD/CHF</button>
+  </div>
+  <div class="panel chart-wrap"><div id="tv_chart" class="tv"></div></div>
+  <div class="panel"><h3 id="followTitle">Following: EUR/USD</h3><p class="muted">This page displays live market information through TradingView's embedded chart. It is for learning/analysis and does not execute trades.</p></div>
+</section>
+
+<section id="coach" class="section">
+<div class="title"><div><span>YOUR TEACHER</span><h2>AI Coach</h2></div></div>
+<div class="coach">
+<div class="panel chat"><div id="messages"><div class="msg ai"><b>FOREX AI COACH</b><p>I'm ready to teach you. I can explain market structure, support/resistance, confirmation, indicators and your practice decisions.</p></div></div><form id="chat"><input id="q" placeholder="Ask your coach..."><button>Send</button></form></div>
+<div class="panel"><h3>Live-analysis checklist</h3><ul><li>✓ Trend / structure</li><li>✓ Key levels</li><li>✓ Momentum</li><li>✓ Volatility</li><li>✓ Confirmation</li><li>✓ Evidence against your idea</li></ul></div>
+</div>
+</section>
+
+<section id="practice" class="section">
+<div class="title"><div><span>PAPER TRADING</span><h2>Practice Guardian</h2></div></div>
+<div class="practice">
+<div class="panel"><h3>EUR/USD — Virtual Account</h3><p class="muted">No real broker connection.</p><div class="buttons"><button data-side="BUY">BUY</button><button data-side="SELL">SELL</button></div><textarea id="reason" placeholder="Explain your reasoning before the practice trade..."></textarea><button class="primary full" id="review">Review With AI Guardian</button></div>
+<div class="panel result" id="result"><div class="shield">🛡</div><h3>Guardian</h3><p>Choose a direction and explain your reasoning. The system will challenge weak assumptions before recording a virtual decision.</p></div>
+</div>
+</section>
+
+<section id="learn" class="section">
+<div class="title"><div><span>SKILL BUILDING</span><h2>Learn Forex</h2></div></div>
+<div class="learn"><article><b>01</b><h3>Market Structure</h3><p>Understand trends, swings and breaks before interpreting a setup.</p></article><article><b>02</b><h3>Support & Resistance</h3><p>Levels are areas to study, not automatic entry signals.</p></article><article><b>03</b><h3>Confirmation</h3><p>Learn to separate evidence from prediction.</p></article><article><b>04</b><h3>Risk</h3><p>Practice risk concepts with virtual capital.</p></article></div>
+</section>
+</main>
+</div>
+
+<script src="https://s3.tradingview.com/tv.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
